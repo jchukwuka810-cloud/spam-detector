@@ -47,3 +47,23 @@ point to spam. Casual words like my, me, ok and how point to ham.
 is old and mostly British and Singaporean, so modern spam may be missed. The
 percentage in the app is a spam score, not an exact probability, because the
 model was balanced.
+
+## Live App
+
+https://josh-spam-detector.streamlit.app/
+
+## How to run locally
+
+1. Clone the repository and open the folder.
+2. Create and activate a virtual environment.
+3. Install the requirements: `pip install -r requirements.txt`
+4. Start the app: `streamlit run streamlit_app.py`
+
+## Files
+
+- `spam.ipynb`: data exploration, cleaning, TF-IDF, training and evaluation
+- `streamlit_app.py`: the web app
+- `text_utils.py`: the text-cleaning function shared by the notebook and the app
+- `spam_model.joblib`, `tfidf.joblib`: the saved model and the saved TF-IDF vectorizer
+- `sms_spam.tsv`: the dataset
+- `requirements.txt`: libraries needed to run the app
